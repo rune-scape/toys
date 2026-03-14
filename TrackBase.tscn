@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dn1m4phu1ckbv"]
+
+[ext_resource type="Script" uid="uid://ok6iclxxjdxm" path="res://TrackBase.gd" id="1_hdyya"]
+
+[node name="TrackBase" type="RigidBody2D" unique_id=412075875]
+mass = 0.1
+gravity_scale = 0.0
+linear_damp = 10.0
+script = ExtResource("1_hdyya")

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dp3lw0casmfd6"]
+
+[ext_resource type="PackedScene" uid="uid://dn1m4phu1ckbv" path="res://TrackBase.tscn" id="1_drgyo"]
+
+[sub_resource type="Curve2D" id="Curve2D_drgyo"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 50, 0, 0, 0, 0, 0, -50, 0)
+}
+point_count = 2
+
+[node name="TrackStraight" unique_id=531913233 node_paths=PackedStringArray("path") instance=ExtResource("1_drgyo")]
+path = NodePath("Path2D")
+
+[node name="Path2D" type="Path2D" parent="." index="0" unique_id=1844970086]
+curve = SubResource("Curve2D_drgyo")

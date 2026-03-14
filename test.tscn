@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://xwkrfh118ql3"]
+
+[ext_resource type="PackedScene" uid="uid://dp3lw0casmfd6" path="res://TrackStraight.tscn" id="1_8uh7m"]
+[ext_resource type="Script" uid="uid://dar8dqia674gx" path="res://test.gd" id="1_ppyta"]
+[ext_resource type="PackedScene" uid="uid://bd7s0ysawp68t" path="res://TrackCurveLeft.tscn" id="2_6uqi0"]
+[ext_resource type="PackedScene" uid="uid://cfcotbwlqspw8" path="res://TrackCurveRight.tscn" id="3_6uqi0"]
+
+[node name="Test" type="Node2D" unique_id=2118894724]
+script = ExtResource("1_ppyta")
+
+[node name="TrackStraight" parent="." unique_id=531913233 instance=ExtResource("1_8uh7m")]
+position = Vector2(277, 57)
+
+[node name="TrackStraight2" parent="." unique_id=1840122769 instance=ExtResource("1_8uh7m")]
+position = Vector2(977, 62)
+
+[node name="TrackCurveLeft" parent="." unique_id=1008959103 instance=ExtResource("2_6uqi0")]
+position = Vector2(455, 49)
+
+[node name="TrackBase" parent="." unique_id=1111802026 instance=ExtResource("3_6uqi0")]
+position = Vector2(705, 87)
